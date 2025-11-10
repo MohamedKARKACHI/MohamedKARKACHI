@@ -5,13 +5,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mohamedkarkachi" alt="mohamedkarkachi" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/@medmmk1" target="blank"><img src="https://img.shields.io/twitter/follow/@medmmk1?logo=twitter&style=for-the-badge" alt="@medmmk1" /></a> </p>
-
 - 🔭 I’m currently working on **React, Vue and GSAP**
 
 - 👨‍💻 All of my projects are available at [https://karkachimohamed.vercel.app/](https://karkachimohamed.vercel.app/)
 
-- 💬 Ask me about **React, Vue, Node.js, UI animations & clean code**
+- 💬 Ask me about **React, Vue, Node.js, NestJS, Springboot, java, UI animations & clean code**
 
 - 📫 How to reach me **karkachimohamed045@gmail.com**
 
